@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Search History</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Search History</h1>
+
+    {% if history %}
+      <table>
+        <thead>
+          <tr>
+            <th>Case Type</th>
+            <th>Case Number</th>
+            <th>Year</th>
+            <th>Time (UTC)</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for row in history %}
+          <tr>
+            <td>{{ row.case_type }}</td>
+            <td>{{ row.case_number }}</td>
+            <td>{{ row.case_year }}</td>
+            <td>{{ row.timestamp }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    {% else %}
+      <p>No history found yet.</p>
+    {% endif %}
+
+    <div class="nav-links" style="margin-top: 15px;">
+      <a href="{{ url_for('index') }}">⬅ Back to Search</a>
+    </div>
+  </div>
+</body>
+</html>

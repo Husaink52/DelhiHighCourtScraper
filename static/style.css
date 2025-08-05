@@ -1,0 +1,127 @@
+/* ===== Base Layout ===== */
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ===== Headings ===== */
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* ===== Form Inputs ===== */
+input[type="text"], select {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0 16px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input[type="text"]:focus, select:focus {
+  border-color: #4e73df;
+  box-shadow: 0 0 5px rgba(78,115,223,0.4);
+  outline: none;
+}
+
+/* ===== Buttons ===== */
+button {
+  display: inline-block;
+  background-color: #4e73df;
+  color: white;
+  font-size: 1rem;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.25s, transform 0.1s;
+}
+
+button:hover {
+  background-color: #3753c7;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* ===== Links ===== */
+a {
+  color: #4e73df;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #2e59d9;
+}
+
+/* ===== Table Styling (for History) ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+table th, table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+table th {
+  background-color: #f0f0f0;
+}
+
+table tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+table tr:hover {
+  background-color: #f5f5f5;
+}
+
+/* ===== Error Box ===== */
+.error {
+  padding: 12px;
+  border-radius: 6px;
+  background-color: #f8d7da;
+  color: #842029;
+  border: 1px solid #f5c2c7;
+  margin: 12px 0;
+}
+
+/* ===== Card (Results view) ===== */
+.card {
+  background: #fafafa;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  margin-bottom: 15px;
+}
+
+/* ===== Navigation Links Container ===== */
+.nav-links {
+  margin-top: 15px;
+}
+
+.nav-links a {
+  margin-right: 15px;
+}
