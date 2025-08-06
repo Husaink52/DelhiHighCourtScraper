@@ -376,6 +376,7 @@ The app uses a single SQLite DB file `court_queries.db`, table `queries`:
   4. How queries appear in the History page.
 * Keep the demo under 5 minutes — highlight the end-to-end flow.
 
+The project has been created using Windsurf and ChatGPT for the structure and coding assistance throughout the project.
 ---
 
 ## License
